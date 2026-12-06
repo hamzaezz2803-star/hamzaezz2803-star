@@ -1,19 +1,15 @@
 {
  "user": "hamzaezz2803-star",
- "updated": "2026-12-05",
- "total": 586,
- "active_days": 43,
- "current_streak": 2,
+ "updated": "2026-12-06",
+ "total": 587,
+ "active_days": 44,
+ "current_streak": 3,
  "longest_streak": 24,
  "best_day": {
   "date": "2026-11-01",
   "count": 57
  },
  "months": [
-  {
-   "month": "2025-11",
-   "total": 0
-  },
   {
    "month": "2025-12",
    "total": 0
@@ -64,38 +60,10 @@
   },
   {
    "month": "2026-12",
-   "total": 3
+   "total": 4
   }
  ],
  "days": [
-  {
-   "date": "2025-11-30",
-   "count": 0
-  },
-  {
-   "date": "2025-12-01",
-   "count": 0
-  },
-  {
-   "date": "2025-12-02",
-   "count": 0
-  },
-  {
-   "date": "2025-12-03",
-   "count": 0
-  },
-  {
-   "date": "2025-12-04",
-   "count": 0
-  },
-  {
-   "date": "2025-12-05",
-   "count": 0
-  },
-  {
-   "date": "2025-12-06",
-   "count": 0
-  },
   {
    "date": "2025-12-07",
    "count": 0
@@ -1550,6 +1518,10 @@
   },
   {
    "date": "2026-12-05",
+   "count": 1
+  },
+  {
+   "date": "2026-12-06",
    "count": 0
   }
  ]
