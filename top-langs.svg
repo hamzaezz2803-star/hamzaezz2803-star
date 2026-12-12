@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="200" viewBox="0 0 450 200">
+  <style>.h{font:700 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#6366F1} .l{font:500 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#C9D1D9} .p{fill:#8B949E}</style>
+  <rect x=".5" y=".5" width="449" height="199" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <text class="h" x="22" y="34">Most Used Languages</text>
+  <clipPath id="c"><rect width="406" height="10" rx="5"/></clipPath>
+  <g transform="translate(22 52)" clip-path="url(#c)"><rect x="0" y="0" width="301.195029768757" height="10" fill="#3178c6"/><rect x="301.195029768757" y="0" width="78.49006059298513" height="10" fill="#f1e05a"/><rect x="379.68509036174214" y="0" width="8.754834638986848" height="10" fill="#8B949E"/><rect x="388.439925000729" y="0" width="7.518078699144407" height="10" fill="#663399"/><rect x="395.95800369987336" y="0" width="4.361474875941896" height="10" fill="#8B949E"/><rect x="400.31947857581525" y="0" width="2.594151509475715" height="10" fill="#e34c26"/><rect x="402.91363008529095" y="0" width="1.7203312891183973" height="10" fill="#3572A5"/><rect x="404.63396137440935" y="0" width="1.366038625590594" height="10" fill="#8B949E"/></g>
+  <g transform="translate(22 96)"><g transform="translate(0 0)"><circle cx="6" cy="-4" r="6" fill="#3178c6"/>
+    <text class="l" x="20" y="0">TypeScript <tspan class="p">74.2%</tspan></text></g><g transform="translate(210 0)"><circle cx="6" cy="-4" r="6" fill="#f1e05a"/>
+    <text class="l" x="20" y="0">JavaScript <tspan class="p">19.3%</tspan></text></g><g transform="translate(0 26)"><circle cx="6" cy="-4" r="6" fill="#8B949E"/>
+    <text class="l" x="20" y="0">PLpgSQL <tspan class="p">2.2%</tspan></text></g><g transform="translate(210 26)"><circle cx="6" cy="-4" r="6" fill="#663399"/>
+    <text class="l" x="20" y="0">CSS <tspan class="p">1.9%</tspan></text></g><g transform="translate(0 52)"><circle cx="6" cy="-4" r="6" fill="#8B949E"/>
+    <text class="l" x="20" y="0">PowerShell <tspan class="p">1.1%</tspan></text></g><g transform="translate(210 52)"><circle cx="6" cy="-4" r="6" fill="#e34c26"/>
+    <text class="l" x="20" y="0">HTML <tspan class="p">0.6%</tspan></text></g><g transform="translate(0 78)"><circle cx="6" cy="-4" r="6" fill="#3572A5"/>
+    <text class="l" x="20" y="0">Python <tspan class="p">0.4%</tspan></text></g><g transform="translate(210 78)"><circle cx="6" cy="-4" r="6" fill="#8B949E"/>
+    <text class="l" x="20" y="0">Inno Setup <tspan class="p">0.3%</tspan></text></g></g>
+</svg>
